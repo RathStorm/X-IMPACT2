@@ -1,0 +1,1 @@
+if (sprite_exists(snapshot)) sprite_delete(snapshot);

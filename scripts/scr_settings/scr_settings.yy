@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_settings",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_settings",
+  "parent":{
+    "name":"BLANK_GAME_FIXED23",
+    "path":"BLANK_GAME_FIXED23.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
